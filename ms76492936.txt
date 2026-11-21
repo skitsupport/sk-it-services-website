@@ -1,0 +1,5 @@
+﻿{
+  "Description": "Domain ownership verification file for Microsoft 365 - place in the website root",
+  "Domain": "skitservices.com.au",
+  "Id": "ca5014bb-3755-4618-9c54-fd45f2ddf7f8"
+}
